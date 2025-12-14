@@ -1,0 +1,12 @@
+MODEL PERFORMANCE METRICS
+==================================================
+
+Accuracy: 0.7928
+AUC-ROC: 0.8290
+Precision: 0.6414
+Recall: 0.4973
+F1-Score: 0.5602
+
+Confusion Matrix:
+TN: 931, FP: 104
+FN: 188, TP: 186

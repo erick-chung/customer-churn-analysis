@@ -1,0 +1,9 @@
+Model Features:
+1. tenure
+2. MonthlyCharges
+3. TotalCharges
+4. SeniorCitizen
+5. num_services
+6. has_protection
+7. has_support
+8. has_autopay
