@@ -188,7 +188,7 @@ telecom-churn-analysis/
 
 Passionate about turning data into actionable business strategy. Experienced in Python, SQL, and data visualization for driving measurable business impact.
 
-**Connect:** [LinkedIn](#) | [Portfolio](#) | [Email](#)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/erick-chung/) | [GitHub](https://github.com/erick-chung) | [Email](mailto:echung428@gmail.com)
 
 ---
 
