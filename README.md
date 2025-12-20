@@ -158,8 +158,8 @@ telecom-churn-analysis/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/telecom-churn-analysis.git
-   cd telecom-churn-analysis
+   git clone https://github.com/erick-chung/customer-churn-analysis.git
+   cd customer-churn-analysis
    ```
 
 2. **Install dependencies**
