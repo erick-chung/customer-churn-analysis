@@ -2,7 +2,7 @@
 
 **Predictive modeling and business strategy to reduce customer attrition**
 
-[View Full Analysis Notebook](notebooks/churn_analysis.ipynb)
+[📘 View Full Analysis Notebook →](notebooks/churn_analysis.ipynb)
 
 ---
 
@@ -11,7 +11,7 @@
 This project analyzes telecom customer data to identify churn drivers and build a predictive model for proactive retention. Using Python and logistic regression, I developed an end-to-end analytics workflow—from data cleaning and exploration to modeling and actionable business recommendations—designed to help telecom providers reduce revenue loss and improve customer lifetime value.
 
 **Key Deliverables:**
-- Churn prediction model (80% accuracy, 0.85 AUC)
+- Churn prediction model (81% accuracy, 0.85 AUC)
 - Data-driven retention strategies targeting 15-25% churn reduction
 - Customer risk segmentation for targeted interventions
 
@@ -56,7 +56,7 @@ Customer churn directly impacts revenue and profitability. For telecom companies
 
 ### 4. Predictive Modeling
 - Built logistic regression model for interpretability
-- Achieved 80% accuracy and 0.85 AUC-ROC
+- Achieved 81% accuracy and 0.85 AUC-ROC
 - Generated churn probability scores for customer risk segmentation
 
 ### 5. Business Recommendations
@@ -75,7 +75,7 @@ Customer churn directly impacts revenue and profitability. For telecom companies
 | **Critical Period** | First-year customers churn at 47.7% - 5x higher than tenured customers |
 | **Service Impact** | Tech support and online security reduce churn by 26-27 percentage points |
 | **Pricing Pattern** | Churned customers pay 22% more on average without perceiving equivalent value |
-| **Model Performance** | 80% accuracy, 0.85 AUC - effective for identifying at-risk customers |
+| **Model Performance** | 81% accuracy, 0.85 AUC - effective for identifying at-risk customers |
 
 ---
 
@@ -96,12 +96,14 @@ Customer churn directly impacts revenue and profitability. For telecom companies
 
 ## Model Performance
 
-```
-Accuracy:  80%
-AUC-ROC:   0.85
-```
+| Metric | Value | Interpretation |
+|---------|--------|----------------|
+| **Accuracy** | 81% | Correctly predicts churn status 81% of the time |
+| **Precision** | 67% | When model predicts churn, it's correct 67% of the time |
+| **Recall** | 56% | Catches 56% of actual churners |
+| **AUC-ROC** | 0.85 | Strong ability to distinguish churners from non-churners |
 
-The logistic regression model effectively identifies at-risk customers while maintaining interpretability for business stakeholders.
+The logistic regression model effectively identifies at-risk customers while maintaining interpretability for business stakeholders. The 0.85 AUC indicates strong predictive power, significantly better than random guessing (0.5).
 
 ---
 
@@ -120,7 +122,7 @@ New customers exhibit the highest risk, with first-year churn at 47.7% - 5x high
 ### Model Performance
 ![Model Performance](visualizations/model_performance.png)
 
-The logistic regression model achieves 80% accuracy with 0.85 AUC-ROC, effectively identifying at-risk customers for targeted retention.
+The logistic regression model achieves 81% accuracy with 0.85 AUC-ROC, effectively identifying at-risk customers for targeted retention.
 
 ---
 
